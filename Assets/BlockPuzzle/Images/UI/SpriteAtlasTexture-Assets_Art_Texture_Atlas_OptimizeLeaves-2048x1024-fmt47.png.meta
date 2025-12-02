@@ -1,0 +1,784 @@
+fileFormatVersion: 2
+guid: efe3129d9613d470c9dbe87c62174919
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -361893908905024747
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_0
+  - first:
+      213: -2844248663890015465
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_1
+  - first:
+      213: -2411266791891047510
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_2
+  - first:
+      213: -4373544766962662333
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_3
+  - first:
+      213: 8857679704896861312
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_4
+  - first:
+      213: 4344925743192106917
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_5
+  - first:
+      213: -6211832061313238955
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_6
+  - first:
+      213: -2933426652070305765
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_7
+  - first:
+      213: 3354482355355366872
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_8
+  - first:
+      213: 7739884355766726399
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_9
+  - first:
+      213: 2016625393061315346
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_10
+  - first:
+      213: 3814773602861445128
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_11
+  - first:
+      213: 4277166775955833339
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_12
+  - first:
+      213: -6789836576017483477
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_13
+  - first:
+      213: 8188546620304636846
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_14
+  - first:
+      213: -1386007068458185721
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_15
+  - first:
+      213: -7168495185617464278
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_16
+  - first:
+      213: -7190779454427702073
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_17
+  - first:
+      213: 2559006654003892996
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_18
+  - first:
+      213: 3261547994992713733
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_19
+  - first:
+      213: -6923775365364234927
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_20
+  - first:
+      213: 6763633823251314406
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_21
+  - first:
+      213: 435238755774150445
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_22
+  - first:
+      213: 6583128984629425323
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_23
+  - first:
+      213: 1282409664713951163
+    second: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_24
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 916
+        width: 63
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 513a651486b4afaf0800000000000000
+      internalID: -361893908905024747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_1
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 733
+        width: 137
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71bc4ffd8e23788d0800000000000000
+      internalID: -2844248663890015465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 824
+        width: 128
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aab63a2d0a5798ed0800000000000000
+      internalID: -2411266791891047510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_3
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 824
+        width: 56
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3440cebd43c0e43c0800000000000000
+      internalID: -4373544766962662333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_4
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 776
+        width: 114
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0847098f2ccccea70800000000000000
+      internalID: 8857679704896861312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_5
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 760
+        width: 71
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a76a6a61f64c4c30800000000000000
+      internalID: 4344925743192106917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_6
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 641
+        width: 208
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 558ba05e6a32bc9a0800000000000000
+      internalID: -6211832061313238955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_7
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 737
+        width: 104
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b10afac70006a47d0800000000000000
+      internalID: -2933426652070305765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 641
+        width: 181
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d5b54cede38d8e20800000000000000
+      internalID: 3354482355355366872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_9
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 644
+        width: 276
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffe241c50d7996b60800000000000000
+      internalID: 7739884355766726399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_10
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 644
+        width: 116
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 213c3764c1e7cfb10800000000000000
+      internalID: 2016625393061315346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_11
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 654
+        width: 68
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 800f719516cc0f430800000000000000
+      internalID: 3814773602861445128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_12
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 633
+        width: 525
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf143f5758c8b5b30800000000000000
+      internalID: 4277166775955833339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1303
+        height: 632
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b29f583bb97a5c1a0800000000000000
+      internalID: -6789836576017483477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_14
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 616
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eabbbf134cf83a170800000000000000
+      internalID: 8188546620304636846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_15
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 230
+        width: 249
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c8e542ae9e3cce0800000000000000
+      internalID: -1386007068458185721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_16
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 410
+        width: 101
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a245c27eb93648c90800000000000000
+      internalID: -7168495185617464278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_17
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 230
+        width: 214
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ccd8a04f28353c90800000000000000
+      internalID: -7190779454427702073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_18
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 212
+        width: 77
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40353cd5efa638320800000000000000
+      internalID: 2559006654003892996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_19
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 231
+        width: 60
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 500ad6bfe98534d20800000000000000
+      internalID: 3261547994992713733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_20
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 89
+        width: 111
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1554dda2dfec9ef90800000000000000
+      internalID: -6923775365364234927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_21
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 0
+        width: 344
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e636b180214ddd50800000000000000
+      internalID: 6763633823251314406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_22
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 89
+        width: 137
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d27b666a7574a0600800000000000000
+      internalID: 435238755774150445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_23
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 13
+        width: 85
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba43a6fbee8fb5b50800000000000000
+      internalID: 6583128984629425323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_24
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 0
+        width: 184
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb78dc9abc80cc110800000000000000
+      internalID: 1282409664713951163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_0: -361893908905024747
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_1: -2844248663890015465
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_10: 2016625393061315346
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_11: 3814773602861445128
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_12: 4277166775955833339
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_13: -6789836576017483477
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_14: 8188546620304636846
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_15: -1386007068458185721
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_16: -7168495185617464278
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_17: -7190779454427702073
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_18: 2559006654003892996
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_19: 3261547994992713733
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_2: -2411266791891047510
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_20: -6923775365364234927
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_21: 6763633823251314406
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_22: 435238755774150445
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_23: 6583128984629425323
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_24: 1282409664713951163
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_3: -4373544766962662333
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_4: 8857679704896861312
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_5: 4344925743192106917
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_6: -6211832061313238955
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_7: -2933426652070305765
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_8: 3354482355355366872
+      SpriteAtlasTexture-Assets_Art_Texture_Atlas_OptimizeLeaves-2048x1024-fmt47_9: 7739884355766726399
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
